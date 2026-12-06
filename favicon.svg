@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Life Dashboard V2: warmer Salbei-Verlauf, Ring in Sand wie die Widgets (01.11.2026: warme Farbwelt) -->
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#6f8f74"/>
+      <stop offset="1" stop-color="#3d4a33"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#g)"/>
+  <circle cx="256" cy="256" r="132" fill="none" stroke="#ead6b3" stroke-opacity="0.3" stroke-width="44"/>
+  <circle cx="256" cy="256" r="132" fill="none" stroke="#ead6b3" stroke-width="44" stroke-linecap="round"
+          stroke-dasharray="829.4" stroke-dashoffset="250" transform="rotate(-90 256 256)"/>
+  <circle cx="256" cy="256" r="34" fill="#fbf8f2"/>
+</svg>
